@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Marcelo Benvenuto 👋
 
-<!--
-**mbenvenuto/mbenvenuto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **[CorujaAí](https://corujaai.com.br)**.
 
-Here are some ideas to get you started:
+I'm building AI-powered infrastructure that connects local businesses, service providers and autonomous AI agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current focus
+
+- Agentic Commerce & AI interoperability
+- Universal Commerce Protocol (UCP)
+- Model Context Protocol (MCP)
+- AI-powered scheduling and workforce management
+- Open, vendor-agnostic ecosystems
+- Bringing agentic commerce to Latin America
+
+### Building the future
+
+I believe AI agents should be able to discover, interact with and transact with local businesses through open standards — regardless of their size or technology stack.
+
+🌎 Building from Brazil, thinking globally.
+
+🔗 [CorujaAí](https://corujaai.com.br) | [UCP Discussion](https://github.com/Universal-Commerce-Protocol/ucp/discussions/1022)
+
+**The owl never sleeps. 🦉**
